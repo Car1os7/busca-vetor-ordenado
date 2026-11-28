@@ -1,60 +1,60 @@
+# Busca em Vetor Ordenado - Tema 5
+
 ## Como executar os códigos
 
-Para executar os algoritmos e realizar os testes empíricos, é necessário possuir o Java JDK instalado e configurado na máquina.
+### 1. Pré-requisitos
 
-1. Baixe os arquivos do projeto.
-2. Abra a pasta do projeto no Visual Studio Code (VS Code).
-3. No menu superior, selecione Terminal > Novo Terminal.
-4. Certifique-se de que o terminal está na pasta que contém os arquivos V0.java até V6.java.
-5. Digite os comandos correspondentes à versão que deseja testar, pressionando Enter após cada comando.
+- Java JDK instalado;
+- Visual Studio Code (VS Code).
 
-*Versão 0:*
+### 2. Baixar o projeto
 
-- javac V0.java
-- java V0
+No GitHub, clique em *Code > Download ZIP*.
+Extraia os arquivos e abra a pasta do projeto no VS Code.
 
-*Versão 1:*
+Certifique-se de que os arquivos V0.java até V6.java
+e Teste.java estejam na mesma pasta.
 
-- javac V1.java
-- java V1
+### 3. Compilar os códigos
 
-*Versão 2:*
+No VS Code, acesse *Terminal > Novo Terminal*
+e execute o seguinte comando:
 
-- javac V2.java
-- java V2
+bash
+javac *.java
 
-*Versão 3:*
 
-- javac V3.java
-- java V3
+A compilação precisa ser realizada apenas uma vez,
+caso os arquivos não sejam modificados.
 
-*Versão 4:*
+### 4. Executar os testes
 
-- javac V4.java
-- java V4
+Execute os comandos abaixo individualmente,
+de acordo com a versão que deseja testar.
 
-*Versão 5:*
+| Versão | Comando |
+|--------|---------|
+| V0 | java Teste 0 |
+| V1 | java Teste 1 |
+| V2 | java Teste 2 |
+| V3 | java Teste 3 |
+| V4 | java Teste 4 |
+| V5 | java Teste 5 |
+| V6 | java Teste 6 |
 
-- javac V5.java
-- java V5
+### 5. Visualizar os resultados
 
-*Versão 6:*
+Após a execução, o terminal apresentará automaticamente
+os tempos de execução em nanossegundos e milissegundos,
+para entradas de 10.000 até 1.000.000 de elementos.
 
-- javac V6.java
-- java V6
+Não é necessário inserir valores manualmente.
 
-O comando javac é responsável por compilar o código, enquanto o comando java realiza sua execução.
+### Observações
 
-## Funcionamento dos testes empíricos
-
-Cada versão está configurada para executar automaticamente os testes com os seguintes tamanhos de entrada: 10.000, 50.000, 100.000, 500.000 e 1.000.000 de elementos.
-
-São realizadas cinco rodadas de 1.000 buscas para cada tamanho de entrada, considerando a mediana dos tempos médios obtidos.
-
-A medição utiliza o método System.nanoTime(), com aquecimento prévio da JVM. Os resultados são apresentados diretamente no terminal em nanossegundos (ns) e milissegundos (ms).
-
-Não é necessário modificar os códigos para realizar os testes.
-
-Para garantir uma comparação adequada, todas as versões devem ser executadas na mesma máquina, com as mesmas entradas e condições de execução.
-
-Os tempos obtidos podem variar de acordo com o processador, a memória, o sistema operacional e as condições de execução da máquina utilizada.
+- O arquivo Teste.java é responsável pela execução
+  e medição do tempo dos algoritmos.
+- Não é necessário modificar os códigos originais.
+- As versões V0 e V1 podem demorar mais para finalizar.
+- Os tempos obtidos podem variar conforme o computador
+  utilizado.
